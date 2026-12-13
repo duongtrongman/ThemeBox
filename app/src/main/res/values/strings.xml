@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ThemeBox</string>
+    <string name="widget_clock_name">ThemeBox Đồng hồ</string>
+    <string name="widget_clock_description">Widget đồng hồ tự động đổi màu theo gói theme bạn đang cài trên điện thoại.</string>
+    <string name="nav_discover">Khám phá</string>
+    <string name="nav_library">Theme đã nhập</string>
+    <string name="nav_icons">Biểu tượng</string>
+    <string name="nav_studio">Tạo theme</string>
+    <string name="import_external_theme">Nhập theme ngoài</string>
+    <string name="import_subtitle">Hỗ trợ gói .zip, .theme, .json từ bộ nhớ hoặc Drive</string>
+    <string name="active_theme_label">Đang áp dụng trên máy</string>
+    <string name="install_to_phone">Cài đặt lên điện thoại</string>
+    <string name="apply_wallpaper_both">Đặt cả Màn hình chính &amp; Khóa</string>
+    <string name="apply_wallpaper_home">Chỉ Màn hình chính</string>
+    <string name="apply_wallpaper_lock">Chỉ Màn hình khóa</string>
+    <string name="export_theme_package">Xuất gói .theme (.zip)</string>
+    <string name="pin_widget_home">Ghim Widget đồng hồ</string>
+    <string name="open_system_style">Mở Cài đặt Giao diện hệ thống</string>
+    <string name="preview_home">Màn hình chính</string>
+    <string name="preview_lock">Màn hình khóa</string>
+    <string name="delete_theme">Xóa gói theme</string>
+</resources>
