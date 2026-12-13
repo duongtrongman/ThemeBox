@@ -1,0 +1,6 @@
+{
+  "name": "ThemeBox",
+  "description": "Cài đặt và tùy biến các gói theme ngoài, hình nền, bộ biểu tượng và widget lên điện thoại Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
